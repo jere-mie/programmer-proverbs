@@ -1,0 +1,756 @@
+A compiler warning is a polite suggestion that you're about to fail.
+Hard problems usually require a walk, not more typing.
+An algorithm is only as good as its input constraints.
+The most elegant code is often the most boring code.
+The code you write today is the technical debt of tomorrow.
+Critique the code, not the coder.
+Be a professional in every interaction.
+A race condition is the most expensive type of bug.
+Embrace the chaos of development; it's where the magic happens.
+Write the failing test first, then the code.
+A failure in the dependency is a failure in your system.
+Don't become a fanboy of one tech stack.
+Latency is the distance between thought and action.
+Every line of code is a contract between the caller and the callee.
+Share your wins, but own your losses.
+Performance is a feature, not an optimization.
+If you can't test it, it's not finished.
+A system is only as strong as its weakest dependency.
+Use explain plans in your database queries.
+Don't force the user to wait for data.
+If you have two versions of the truth, you have no truth.
+Be the mentor you wish you had.
+Metrics, logs, and traces are the tripod of observability.
+The database schema is the skeleton of the application.
+Build for the long term, even if you're leaving soon.
+The bottleneck is rarely where you think it is.
+If you are troubleshooting, keep a log of what you tried.
+Design for failure, and you will accidentally design for success.
+Use encryption at rest and in transit.
+Be the person who solves problems, not the one who highlights them.
+Read more than you write.
+A wizard is a UI for a process the developer didn't want to explain.
+Don't chase the newest tool; chase the best one for the job.
+Code that works is rarely the code you first wrote.
+Acknowledge when an architecture is no longer fit for purpose.
+Maintainability is the primary metric of success.
+Technology is a tool for empowerment.
+If the UI is stuck, the main thread is likely held captive.
+When the tests pass and it still doesn't work, verify your test.
+Understand the hardware.
+Normalization is for data integrity; denormalization is for performance.
+Code should be as small as possible, but no smaller.
+Cache invalidation is the second hardest problem.
+A feature is a debt that requires maintenance.
+A design pattern is a tool, not a mandate.
+The best developer is the one who solves the business problem first.
+Automate the boring, focus on the creative.
+Mentor a student or a junior dev.
+A bug that can't be reproduced is a lesson in humility.
+If the code looks like a pyramid, start refactoring.
+The easiest code to maintain is the code you didn't write.
+A good architecture allows you to defer decisions.
+Good architecture makes the future easier.
+Encapsulate data; expose behaviors.
+Accessibility is not a feature; it is a right.
+Security is not a feature; it is a foundation.
+The compiler is your first reviewer.
+If you think it's a timezone issue, it's a timezone issue.
+If you can't test it, it's bad design.
+A bug in the hand is worth two in the backlog.
+Dependency updates are security patches.
+If the code is slow, the bottleneck is I/O or an algorithm.
+Small functions are easy to test, easy to read, easy to love.
+The faster you code, the slower the project goes.
+Be a professional; treat your career like a business.
+If you don't know the requirements, don't write code.
+The most common error is the one you think you can't make.
+Touching old code is like archaeology; wear gloves.
+A secure system is designed, not patched.
+Debugging is the process of eliminating the impossible.
+Take breaks; your brain needs to clear the cache.
+Don't just do the work; understand the impact.
+Don't be a slave to the framework.
+Boolean flags are often the first sign of a bad design.
+Configuration is code that hasn't found a home yet.
+Understand the hardware to write efficient software.
+Don't let data flow through globals.
+Immutability is the path to concurrency sanity.
+Your reputation is built on the code you leave behind.
+A crash is a mercy compared to data corruption.
+Code reviews are meant to improve code, not people.
+Performance starts at the design phase.
+Don't hardcode credentials in your source code.
+The code you write today will be replaced by something better.
+Performance is a feature, not an afterthought.
+Decoupling is the art of making parts that don't know each other.
+Ethics is the foundation of long-term reputation.
+Schema migrations are the riskiest operations.
+Find a mentor, even if it's a book.
+Avoid "YAGNI" (You Ain't Gonna Need It) by focusing on today's requirements.
+Never trust the user's input.
+Don't get attached to a single stack.
+Understand the fundamentals (data structures, algorithms, OS, networks).
+If you're tired, you're more likely to write bugs.
+A memory leak is a slow goodbye.
+Simplicity is the ultimate scalability.
+A silent error is a ticking time bomb.
+When the data is wrong, check the transformation logic.
+Admit when you don't know; it builds more trust than pretending.
+Simplicity is the ultimate sophistication in architecture.
+Enjoy the process of building, not just the result.
+The best design is the one that changes least.
+Global state is the root of all misery.
+Backups are worthless if you haven't tested the restore.
+A design pattern is a common solution to a common problem.
+Data transformation is where the business hides its secrets.
+Plan for how to pay down the debt.
+Seek mentors; be a mentor.
+Wisdom is knowing which battles to fight.
+Don't hide in your office; engage with your team.
+Don't spend time on low-value tasks.
+Be a human first, a developer second.
+Never fix a bug you haven't reproduced.
+If it takes all day to debug, you're missing the forest for the trees.
+A long method is just a class trying to escape.
+A system is only as secure as its weakest link.
+Write tests to define the requirements, not just to catch bugs.
+The simpler the data, the faster the logic.
+Consensus is better than authority.
+Be curious about the things you don't understand.
+Code is a medium, not the message.
+Debugging is twice as hard as writing the code.
+Use the "rule of two" for design decisions.
+The best architecture is the one that is easiest to change.
+Manage your secrets securely (use secret managers).
+If the stack trace is a mile long, the layers are too thick.
+If you have a problem, bring it up early.
+A PR review is a chance for a dialogue.
+Don't use a regex to solve a problem that a string search can.
+Build your deployment pipeline to be automated.
+Logical fallacies in code are bugs in the soul.
+You learn more from failing in production than passing in theory.
+A technical decision is a trade-off in disguise.
+Principle of least privilege is the gold standard for security.
+Revisit your design decisions as the system grows.
+Architecture isn't about perfection; it's about balance.
+Scalability is just managing constraints.
+A bug found in development is a win; in production, it's a loss.
+If the error message is vague, the code is likely obscure.
+Never stop advocating for quality.
+Software development is 10% typing and 90% thinking.
+Loose coupling is the secret to a long life.
+If the database is slow, check the index.
+A missing index is the silent performance killer.
+If you don't have a test for it, it doesn't exist.
+A system that is hard to deploy is a system that won't be improved.
+Error messages should be a map, not a riddle.
+The bug is always in the last place you look.
+The best error handling is preventing the error.
+Good architecture makes the right thing easy to do.
+Ask questions until you understand the "why."
+Write once, read many times.
+Bad news early is better than bad news late.
+The more code you write, the more places bugs have to hide.
+Knowledge is shared; wisdom is earned.
+Your health is worth more than a deadline.
+If you see a warning, treat it like a defect.
+A team that laughs together writes better code together.
+Leave the codebase better than you found it.
+Error messages should be human-readable, not system-readable.
+Don't trust the external API; validate the input.
+The editor is just a tool; the mind is the engine.
+If the debugger shows nothing, the problem is higher up.
+A dead code path is a breeding ground for confusion.
+The compiler error is a hint, not an insult.
+Work-life balance is a binary switch, keep it toggled on.
+Architecture is about making trade-offs.
+Write code that is easy to delete.
+Your value is not determined by your commit streak.
+If the deployment is manual, it's a manual error waiting to happen.
+Share your failures; they are the best teachers.
+A test that fails is a success; it saved you from a bug.
+Use a VPN or VPC for internal communication.
+Monitor your production system.
+If you don't understand the problem, the solution will be wrong.
+Coding is a conversation with the future.
+Data breaches ruin lives; build with caution.
+A function with more than three arguments is a code smell.
+A rollback is a sign of wisdom, not failure.
+If the service needs to be highly available, design it for failure.
+Every bug fixed is a lesson learned in systems theory.
+Protect your users; they are your greatest asset.
+Version your APIs from day one.
+Don't push code on a Friday afternoon.
+Don't log PII (Personally Identifiable Information).
+Resilience is the goal of every system.
+A portfolio of your work is better than a resume.
+Code is a marathon, not a sprint.
+If you need a global variable, you've lost the war.
+Build systems that are easy to secure.
+Seek feedback from those who disagree with your approach.
+If you need a diagram to explain the flow, it's too complex.
+If you can't test a module in isolation, it isn't modular.
+A vulnerability in your code is a liability for your user.
+Coverage is not quality; testing the wrong thing is still wrong.
+Explain the technical cost of a feature to the stakeholder.
+Global state is an invitation to chaos.
+Code is written for humans, read by machines.
+Avoid long-lived feature flags; they are future technical debt.
+Never trust user input, even if it looks safe.
+A bug report without reproduction steps is a mystery novel without an ending.
+Above all else, make it work.
+Don't reinvent the wheel, but learn how the axle works.
+Trust, but verify via unit tests.
+The compiler isn't gaslighting you; you're just tired.
+Don't use a sledgehammer to crack a nut, nor a microservice for a script.
+Share what you know; it grows the team.
+The error message is only as good as the developer who wrote it.
+Naming a variable is the first act of creation and the hardest.
+Good architecture allows for deferring decisions.
+The terminal is the forge; the IDE is the showroom.
+Understand the trade-offs of the tools you choose.
+Avoid "hero" development; focus on collective ownership.
+The user doesn't care about your elegant architecture.
+Single responsibility is the key to maintainability.
+Threat modeling is a powerful design tool.
+Event-driven systems require disciplined design.
+Tomorrow's legacy code is today's "modern" solution.
+If a component fails, the system should survive.
+Users don't care about your refactor.
+Code reviews should be a conversation, not an interrogation.
+Know when to say "no" to a feature.
+Give back to the community that helps you.
+Your code impacts the world; be aware of that impact.
+Step away from the screen to solve the problem.
+A team that communicates together, deploys together.
+Focus on the output, not just the process.
+Learn to say "I don't know, let's find out."
+Code structure should mirror domain structure.
+Blue-green deployments reduce downtime risk.
+Mentor juniors; you were once in their shoes.
+Don't build for a million users if you don't have one.
+Stay humble, even when you're the expert.
+Data structures dictate your algorithms; pick wisely.
+Be clear on the acceptance criteria.
+An unplanned feature is a planned bug.
+A library is a shortcut that sometimes leads to a dead end.
+Your career is unique to you.
+Automate your dependency security scanning.
+If it works in development but fails in production, it's environment-dependent.
+A vulnerable dependency is an open door.
+A mentor is someone who helps you learn how to learn.
+If you need a helper class for your helper class, rethink.
+A great developer is a professional problem solver.
+Career growth comes from taking risks.
+Learn a new language every year.
+Learn how your OS works, not just your IDE.
+Design the API for the caller, not the database.
+Take notes, even if you never read them again.
+Every microservice is a distributed system in disguise.
+The code you write today is the history of tomorrow.
+Diplomacy is the secret language of architects.
+Comments that state the obvious are just noise.
+Reverting code is a valid engineering strategy.
+A short meeting is better than an email.
+If you don't need the data, don't store it.
+If you need a comment to explain a variable, rename the variable.
+Look for the "off-by-one" error.
+A bottleneck is a reminder of where you didn't plan.
+Design for the common case; handle the rare case gracefully.
+Database schema changes should be automated and reversible.
+The most dangerous code is the "clever" one-liner.
+Keep it simple, keep it fast, keep it reliable.
+Dependencies are other people's code you have to own.
+Data integrity is non-negotiable.
+A system that is easy to test is usually easy to design.
+A test suite is your early warning system.
+Don't build custom protocols.
+A good test is the best documentation.
+The user's patience is a finite resource.
+Code that is "impossible" to break usually is.
+The smartest person in the room is the documentation.
+Feedback loops make users feel heard.
+Don't be the person who breaks the build and leaves.
+Choose the database that fits the query pattern.
+Every system eventually dies; build it to be replaced.
+A shared vision prevents siloed development.
+The best refactor is a deletion.
+Architecture is a living entity.
+Code reviews are for learning, not for ego.
+Transparency builds trust.
+If you don't know the state, you can't predict the outcome.
+Your database schema is your most important API.
+Test early, test often.
+Learn the language, then learn the paradigm.
+Consistency, Availability, Partition Tolerance: pick two.
+Don't catch an exception you don't know how to handle.
+A state machine is often the answer to a messy process.
+A package manager is a way to download your future problems.
+Get into the "flow" and stay there.
+If you see code you didn't write, treat it with respect.
+Constants are for values; variables are for state.
+Own your professional growth.
+The most important tool in a developer's kit is the 'Undo' button.
+Use meaningful error codes.
+Use meaningful types to reduce invalid states.
+Reproduce the error before you hypothesize the cause.
+Simplicity is better than feature bloat.
+A stable API is a promise you keep to strangers.
+Learn the value of silence.
+A distributed system is a trade-off engine.
+Understand the business goal behind the ticket.
+A condition that can't be met is a feature that won't be used.
+A junior fixes the bug; a senior fixes the process that allowed it.
+Modularity is the art of isolation.
+Write code that makes you feel like you are solving a puzzle.
+Infrastructure as code is the only way to have repeatable environments.
+The user doesn't care how elegant your code is; they care if it works.
+Value people over technology.
+Take ownership of your career trajectory.
+Strive for beauty in your code, but clarity is more important.
+Storage is cheap, but retrieving data is expensive.
+A test suite is your safety net.
+Mastery is a journey with no finish line.
+If you have to debug via binary search, you've failed.
+If the process is broken, fix it.
+Understand the costs of every decision.
+Use an API gateway if you have many services.
+Documentation is the most inclusive code you can write.
+Work in small, incremental steps.
+If the design is complex, the user experience will be poor.
+Know your IDE, and it will know you.
+Avoid side effects; they make code unpredictable.
+A database is a tool, not a religious symbol.
+A team's velocity is limited by its weakest communicator.
+If the build fails, fix it immediately.
+If a feature is hard to test, it's probably poorly designed.
+Don't make assumptions about your team's knowledge.
+A clear head is worth more than a powerful machine.
+Don't fight the language; learn its idioms.
+Learn the "how" by reading the source.
+Keep your event schema stable.
+Don't mock the database unless you absolutely have to.
+Respect the time of your reviewers.
+Take ownership of your time.
+Every line of code is a liability.
+A good developer is a perpetual student.
+A team that trusts each other moves faster.
+Write the code you want to exist in the world.
+Be the advocate for the user, not just the code.
+State is the enemy of scalability.
+You can't fix a bug you can't reproduce.
+Technology is a tool, not the end goal.
+Use your influence to improve the team.
+Design for the "happy path" first, then secure the "unhappy path."
+Dockerize your environment to solve the "works on my machine" problem.
+Favor explicit over implicit code.
+If you have no metrics, you have no visibility.
+Understand the stack, from kernel to cloud.
+Legacy code is just code that works and has no friends.
+A thread is a path; a lock is a tollbooth.
+If you didn't write a test, you didn't fix the bug.
+If you see a problem, propose a solution.
+A helpful comment is worth more than a clever line.
+A stack trace is a map; don't ignore the landmarks.
+A configuration-heavy system is a hidden code system.
+If you're explaining your code, you're apologizing for it.
+The best line of code is the one you had the courage to delete.
+If you change two things at once, you will never know the cause.
+Comments explain *why*, code explains *how*.
+If you can't read the logs, you can't see the problem.
+A load balancer is your gateway to scalability.
+A system that cannot be observed cannot be managed.
+Trust your tests more than your code.
+A giant class is a god that has lost its mind.
+If you can't draw it, you can't build it.
+Conflict in a team is just a difference in context.
+A breaking change is a breach of contract.
+Immutable state is the key to local reasoning.
+A broken build is a broken team.
+The simpler the interface, the more powerful the tool.
+Growth is uncomfortable, but it's the only way forward.
+If the problem is hard, the solution is likely simple but subtle.
+Documentation is a love letter to your future self.
+Focus on the value delivered, not the features built.
+The error message is the bridge between you and the truth.
+Practice your disaster recovery.
+Be the person you would want to work with.
+Your career is a marathon, not a sprint.
+A "random" bug is just a bug you don't understand yet.
+Eat well, sleep well, code well.
+Log access, not sensitive personal information.
+Use a task manager that doesn't feel like work.
+Don't let team politics rot the code.
+Don't premature cache; you'll just have two problems.
+If it takes more than a minute to explain, the design is flawed.
+Test your deployment in a staging environment.
+Complexity is a debt that the user eventually pays.
+If you can't explain it simply, you don't understand it well enough.
+The hardest bug to fix is the one that happens "sometimes."
+If the network is involved, it will time out.
+Don't compare your career path to others.
+If you can't find the bug, step away.
+Be clear about what you need from others.
+Data is the only thing that matters in the end.
+Share your mistakes; they are valuable lessons for others.
+Read the manual before you write the code.
+Don't hoard old code in commented-out blocks.
+Technical debt is a loan taken against your future velocity.
+Deep work requires total silence.
+Build things that make life easier, not more complex.
+If you have to debug via documentation, the code is wrong.
+The most important thing in programming is to have fun.
+Your code is a reflection of your mindset.
+Polymorphism is the art of being many things to many callers.
+A good user story is short, sharp, and actionable.
+If you are afraid to change it, the design is already broken.
+Don't reinvent the wheel, but know how to build a better tire.
+Legacy code is simply code that works.
+Don't build a cathedral when a shed will do.
+Explain your technical choices; don't just state them.
+Follow the innovators; build on their shoulders.
+Comments are a failing grade for clarity.
+The future of software is more abstraction, not less.
+The most flexible code is the code that makes the fewest assumptions.
+Take care of your mental health.
+Logic is the skeleton; data is the blood.
+Don't accept bad requirements without pushing back.
+Avoid "hidden" state changes.
+Database connections are finite; manage them carefully.
+Automation is the key to consistency.
+API versioning is a promise you make to your future self.
+A test environment should mirror production as closely as possible.
+The future is written in lines of code.
+Develop an eye for quality.
+Security is not an afterthought.
+Attend conferences to get inspired, not just to learn.
+Your worth is not measured by lines of code.
+Teaching is the best way to learn.
+A bad architecture is harder to fix than bad code.
+Profilers are your best friends in performance tuning.
+Write down your plan before you touch the keyboard.
+A cryptic error code is a middle finger to the user.
+Network calls are expensive; minimize them.
+A build that takes an hour is a build that never happens.
+Log the state, not the feeling.
+Version control is the safety net of the digital acrobat.
+Build relationships across the organization.
+A system that can't be monitored is a flying blindfold.
+Always have a fallback for the cache.
+If you swallow an exception, document why.
+Feature flags allow you to decouple code deployment from feature activation.
+Politics in code is usually about fear.
+Never compromise on quality.
+Learn the command line; it is your gateway.
+Don't fear the refactor.
+A shell script is a temporary solution that lasts ten years.
+Don't work through the night; you'll pay for it in bugs.
+Concurrency is the art of making mistakes in parallel.
+The fix that works in your head isn't the one that works in the build.
+A breach happens; have an incident response plan.
+Recursion is elegant until it hits the stack limit.
+The compiler is your most honest critic.
+Your reputation is your greatest career asset.
+Don't trust the GUI; understand the CLI.
+Data structures outlive the code that manipulates them.
+Code for the person who will maintain it, especially if it's you.
+Software is the architecture of the modern world.
+If the task is repetitive, script it.
+A good name is better than a thousand comments.
+Test the input, test the output, test the unexpected.
+Batch your meetings to keep your deep work time.
+Don't burn bridges; the tech industry is small.
+A side project is a sandbox for growth.
+Break down large tasks until they are laughably small.
+Data is precious; handle it with care.
+Sometimes the bug is just a typo in the config.
+Don't build a framework if a library will do.
+The UI is the handshake; the API is the promise.
+Communicate changes to the system clearly.
+The UI should be a mirror of the user's mental model.
+If you aren't using version control, you are living dangerously.
+If the requirements change daily, the foundation must be liquid.
+A hero who leaves creates a system no one can touch.
+The database is the truth; the cache is a polite rumor.
+A small, incremental PR is more likely to be merged.
+A mock is a lie you tell your tests to keep them happy.
+Clean tests are just as important as clean code.
+The hardest part of programming is deciding what not to build.
+Test the happy path and the nightmare scenario.
+Value outcomes over output.
+A bug in a library is a bug in your project.
+Error handling is not an afterthought; it is part of the API.
+A well-placed break statement is a sign of clear control flow.
+The most dangerous command is the one you don't understand.
+Scaling horizontally is almost always better than vertically.
+If you can't describe it as a flow, you can't code it as a function.
+Security through obscurity is no security at all.
+Entropy is the default state of any codebase.
+Acknowledge your mistakes openly.
+Stagnation is the silent death of a career.
+Study algorithm complexity to make better choices.
+Don't write for the compiler; write for the teammate.
+If you don't build it, someone else will.
+If the code is hard to read, it's hard to fix.
+Logic should be transparent; data should be opaque.
+Code coverage is a metric, not a target.
+A system failing silently is the worst failure.
+Build things that excite you.
+The most powerful tool is a focused mind.
+Quality is a habit, not an act.
+Don't debug your tests; fix your code.
+A circular dependency is a snake eating its own tail.
+Consistency in UI is more important than perfection.
+Keep the build fast, or developers will stop building.
+Keep state localized to the smallest possible scope.
+Choose the right tool, even if it's "boring."
+A team is only as strong as its weakest process.
+Language is just a tool; pick the right one for the job.
+Understand the fundamentals; frameworks change.
+Write code that makes you proud.
+The code works, but the requirements were wrong.
+Every feature added is a feature to be maintained.
+Change is the only constant in technology.
+Code is for humans to read and machines to execute.
+A distributed system is a puzzle where the pieces keep moving.
+Math is the secret weapon of great developers.
+The fix that works in production is the only one that counts.
+A crash is better than corrupted data.
+Security is the boundary between safe and sorry.
+A stateful service is a burden.
+Don't be afraid to flag unethical requirements.
+Consistency is more important than perfection.
+Document for the person joining the team next month.
+Think about what happens when the network fails.
+A long parameter list is a cry for help.
+Dependency injection is just a fancy way of saying 'passing arguments'.
+If you build it, you are responsible for it.
+Interfaces should be small and focused.
+Performance bottlenecks are usually in the I/O.
+Your code is a conversation between you and the future.
+The shorter the feedback loop, the better the code.
+Assume your code is wrong; it usually is.
+Automation is the key to human freedom.
+The most complex code is usually the least necessary.
+The UI is the only part of the app the user actually sees.
+Users will find ways to break your app you never imagined.
+Don't document the code; document the intent.
+If a colleague is struggling, offer help.
+Don't debug in a panic; take a walk.
+A messy build pipeline is a thief of time.
+Learn the history of computing to avoid repeating it.
+Empower others to take ownership.
+Learn how to negotiate your salary and your scope.
+A developer who can't write is a developer with limited impact.
+Test early, test often, test everywhere.
+Every abstraction has a cost; choose wisely.
+Don't over-engineer simple CRUD tasks.
+Respect the legacy code; someone worked hard on it.
+A healthy team culture is a competitive advantage.
+Remember that behind every piece of software is a user.
+An algorithm is a recipe for a machine.
+If you find one bug, look for its brothers.
+When the test fails, celebrate the discovery of a bug.
+If the code is non-deterministic, you have a concurrency issue.
+Don't guess; inspect the stack trace.
+Don't repeat code, but don't abstract too early.
+A mistake you learn from is a lesson, not a failure.
+Documentation is the most productive thing you can do.
+A code review is a fresh pair of eyes on a tired problem.
+If the user can't find it, it doesn't exist.
+A function should do one thing and do it with conviction.
+Think about the edge cases while you are writing the core.
+Documentation is a love letter you write to your future self.
+The "happy path" is only one of many.
+A circular dependency is a design death spiral.
+Be patient with yourself and others.
+An event-driven architecture is powerful but complex to trace.
+Your impact is measured by the people you help.
+A memory leak is a debt that never gets repaid.
+If you don't like the environment, you have the power to change it.
+A microservice is a way to turn a local problem into a network problem.
+Learn the "why," not just the "how."
+A burned-out developer is a risk to the system.
+A test suite that is hard to run will never be run.
+Never stop dreaming of what you can build next.
+Learn different paradigms (functional, object-oriented, procedural).
+A monolithic architecture is only a mistake if it shouldn't be a monolith.
+A memory leak is a ghost that eats your performance.
+Don't just build; create.
+Shortcuts are for those who value time over clicks.
+Write tests as if the code you write will be deleted.
+Write down the problem before solving it.
+Test with real users, not just your team.
+A fast app is a feature.
+A good user experience hides the complexity of the code.
+Code is language; use it to tell a clear story.
+Respect the process, but challenge it when it breaks.
+Don't marry your own code.
+Build the simplest thing that works.
+Help your non-technical colleagues understand the limitations.
+The best API is the one you can guess.
+A beautiful architecture is a form of art.
+Don't build your own infrastructure if you can buy it.
+A happy team writes better code.
+A feature request is a puzzle for tomorrow.
+Technology is a tool, not an end.
+Don't chase the newest tool if it doesn't solve a real problem.
+A function should do one thing and do it well.
+Loose coupling is the key to scalability.
+Pomodoro is a tool, not a religion.
+Idempotency makes retries safe.
+An API is forever; choose your endpoints wisely.
+A well-designed system is boring to operate.
+If the comment disagrees with the code, both are likely wrong.
+The bug is rarely in the library; it's in your use of it.
+Be clear, be concise, be kind.
+A good design is one that is easy to reason about.
+Throughput vs. Latency: pick one to prioritize.
+Anonymize user data whenever possible.
+Be mindful of the ethics of your creations.
+You cannot debug your life with a compiler.
+Never assume the user is wrong; assume the system is misunderstood.
+Don't look for the bug; look for the deviation.
+The logs are the diary of a dying process.
+Ethical coding is not optional.
+Security should be baked into the architecture, not bolted on.
+The fastest code is the code that never runs.
+The network is never reliable; assume the cable is unplugged.
+Learn your editor's keyboard shortcuts.
+A feature that is hard to test is a feature that is hard to trust.
+Latency is the silent killer of user experience.
+Security is a process, not a state.
+If the cache is invalid, your data is garbage.
+Consistent state is expensive; choose eventual consistency if possible.
+Trust your intuition after you've mastered the fundamentals.
+A test should be deterministic; flaky tests are noise.
+An engineer is someone who makes things work; a developer makes things last.
+If the environment is different, the code will fail.
+Automate the deploy; it should be boring.
+Don't be afraid to delete your own code.
+The cost of code is the cost of reading it later.
+Complexity is the enemy of reliability.
+Coding is the art of telling a computer what to do, and a human why.
+If a variable name is temp, you haven't defined its purpose.
+A clear plan is 80% of the work.
+Immutable data is a story that never changes.
+A system that can't be monitored is a system that can't be managed.
+The cost of a bad name is paid in developer confusion.
+Global variables are a secret waiting to be betrayed.
+Hard-coded values are future traps.
+Your network is defined by how you treat others.
+Complexity is the enemy of security.
+Security audits should be part of the pipeline.
+The best tool is the one you know how to use well.
+If your code depends on the order of execution, simplify.
+A class should be a single source of truth, not a warehouse.
+Two heads are better than one, but two pull requests are better than a merge conflict.
+A database is not just a place to store bits; it's a protocol.
+Pass only the data you need.
+Don't fix bugs in a state of exhaustion.
+Test-Driven Development is about design, not just testing.
+If the test passes but the app fails, the test is missing a case.
+Every bug is a story of how the world really works.
+If you are writing a lot of glue code, your interfaces are misaligned.
+Collaboration is faster than isolation in the long run.
+A small bug can cause a system-wide catastrophe.
+Technical decisions should be based on data, not bias.
+A flaky test is worse than no test.
+Trust the tool, but verify the output.
+Don't optimize for the compiler; optimize for the reader.
+If the function is too long, it's doing too much.
+Personal data is a liability; anonymize it.
+Your network is your safety net.
+Be helpful, even when it's not in your job description.
+Privacy should be built-in, not bolted on.
+You are a student for your entire career.
+The most important part of a project is the people who build it.
+If the design is hard to talk about, it's not clear.
+Scalability is the ability to handle success without panicking.
+A well-placed log statement is worth a thousand debugger steps.
+Use modern encryption standards.
+The best comments are those you don't have to write.
+A function's name should be a verb; a variable's name should be a noun.
+A well-named variable is a self-documenting predicate.
+A variable's scope should be as small as its impact.
+Code rot starts the day the original author leaves.
+A broken build is a signal to stop everything.
+Understand the ROI of technical debt.
+When the tests pass but the feature fails, check the specs.
+Design for change, because it will come.
+A sharp tool is only dangerous to the unskilled.
+Share the knowledge, not just the load.
+A cache is a problem that requires a strategy.
+Version control is the only time machine that actually works.
+Mock the dependencies, test the logic.
+Software is a bridge between human intent and silicon reality.
+Understand how your work contributes to the bottom line.
+Listen more than you speak in design meetings.
+A service should only have the permissions it needs.
+Understand the cost of your technical choices.
+Be humble enough to ask, be confident enough to teach.
+Every service needs a well-defined boundary.
+Security is a shared responsibility.
+If it's worth doing, it's worth doing with type safety.
+The CLI is the truth told to the machine to get things done.
+Build to be changed, not to last forever.
+Your health is more important than your job.
+Performance is closer to the hardware than the framework.
+Quality is a byproduct of focus.
+Read books, not just tutorials.
+Data integrity is the highest priority.
+Ego is the death of collective code ownership.
+If it's not in version control, it didn't happen.
+The "quick fix" is usually the "long-term problem."
+If the problem seems to be the hardware, it's the software.
+If the requirements are unclear, the output will be wrong.
+The network is unreliable; code accordingly.
+Every public interface is a prison you build for yourself.
+A framework is a beautiful cage; choose your bars wisely.
+Automate your setup process.
+If your code requires magic, it's not engineering.
+A good developer makes others around them better.
+The most stable system is the one that does nothing.
+Software is art, craft, and science combined.
+Ask for feedback early and often.
+Understand the business model before you write the requirements.
+Write code that you would be proud to put your name on.
+If the code is slow, profile it before you optimize it.
+Diverse teams build better software.
+If you can't test it, you don't understand it.
+Commit often, but push finished work.
+Respect your user's data as if it were your own.
+Least privilege is not just a concept; it's a practice.
+Don't be a gatekeeper of knowledge.
+Seek out the most difficult problems; that's where the growth is.
+The hardest problem in computer science is naming things.
+If your code needs a README to be understood, rewrite it.
+The more 'clever' the code, the harder the debug.
+Take feedback as a gift, even when it's hard to swallow.
+A switch statement in every method is a sign of poor design.
+Know the cost of abstractions.
+Think like an attacker to build better defenses.
+Read the source code of projects you admire.
+You are not your code, and you are not your job title.
+Learn how to say "no" to feature creep.
+Stay humble, stay hungry.
+Event-driven architecture is powerful but hard to debug.
+Support your team's growth, and your own will follow.
+Learn to communicate your technical ideas to non-technical people.
+Solve the right problem, not just the technical problem.
+If you're stuck for an hour, ask for help.
+Your job is to solve business problems, not write code.
+A bug in production is a ghost that haunts the developer's sleep.
+Write blog posts about what you learn.
+Write code for the maintainer who will hate you.
+Learn to negotiate your value.
+Security is not an afterthought; it is the foundation.
+Graceful degradation is a sign of a mature system.
+A library is a contract; choose your partners carefully.
+Log the context, not just the error.
+High cohesion within components is better than high coupling between them.
+A good code review is a collaborative act of kindness.
+Canary releases help you validate changes with a subset of users.
+Read documentation, not just tutorials.
+If the system crashes, check the memory.

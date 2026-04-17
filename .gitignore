@@ -1,0 +1,41 @@
+# ----- Binaries and Executables -----
+# Compiled project binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+out/
+
+
+# ----- Testing and Coverage -----
+# Test binary, built with `go test -c`
+*.test
+# Output of the go coverage tool, produced by `go test -coverprofile`
+*.out
+cover.out
+coverage.txt
+
+# ----- Dependencies -----
+# Godep old dependency management
+Godeps/
+# Vendor directory is usually ignored unless you want to 
+# "freeze" dependencies in your repo (not recommended for modules)
+# vendor/
+
+# ----- Environment and Secrets -----
+# Local environment files (database credentials, API keys)
+.env
+.env.local
+
+# ----- OS and Editor Specific -----
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# IDEs (VS Code, JetBrains)
+.vscode/
+.idea/
+*.swp
+*.swo
